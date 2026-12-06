@@ -152,3 +152,7 @@ Bu repo, "birkaç kod örneği" barındıran bir klasör değildir. Bu repo; ken
 
 ---
 *Bu rehber, teknik bir dökümandan ziyade, yaşayan bir mühendislik ruhudur. Kendini inşa etmeye hazır mısın?*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
